@@ -227,7 +227,7 @@
   &kp F6   &kp F7   &kp F8         &kp F9  &kp F10    &kp PAGE_UP         &kp HOME            &kp UP_ARROW        &kp END             &kp C_VOLUME_UP
   &kp F1   &kp F2   &kp F3         &kp F4  &kp F5     &kp PAGE_DOWN       &kp LEFT_ARROW      &kp DOWN_ARROW      &kp RIGHT_ARROW     &kp C_VOLUME_DOWN
   &kp F11  &kp F12  &kp LS(LG(S))  &trans  &trans     &kp RA(RC(RG(N1)))  &kp RA(RC(RG(N2)))  &kp RA(RC(RG(N3)))  &kp RA(RC(RG(N4)))  &kp C_MUTE
-  &trans   &trans   &trans         &trans  &trans     &trans              &trans              &trans              &kp RA(RC(RG(N5)))  &kp RA(RC(RG(N6)))
+  &trans   &trans   &to 4          &trans  &trans     &trans              &trans              &trans              &kp RA(RC(RG(N5)))  &kp RA(RC(RG(N6)))
             >;
         };
 
@@ -237,6 +237,15 @@
   &trans  &trans  &trans  &trans  &trans    &kp RBKT   &kp RS(LEFT_BRACKET)  &kp RS(RIGHT_BRACKET)  &trans  &trans
   &trans  &trans  &trans  &trans  &trans    &kp EQUAL  &kp RS(COMMA)         &kp RS(DOT)            &trans  &trans
   &trans  &trans  &trans  &trans  &trans    &trans     &trans                &trans                 &trans  &trans
+            >;
+        };
+
+        poe {
+            bindings = <
+  &trans  &kp Q   &kp W   &kp E      &trans    &trans  &trans  &trans  &trans  &trans
+  &trans  &kp A   &kp S   &kp D      &trans    &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans     &trans    &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &kp SPACE  &trans    &trans  &trans  &to 0   &trans  &trans
             >;
         };
     };
