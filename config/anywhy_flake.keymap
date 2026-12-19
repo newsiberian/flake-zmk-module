@@ -242,10 +242,10 @@
 
         poe {
             bindings = <
-  &trans        &kp Q   &kp W   &kp E      &trans    &trans  &trans  &trans  &trans  &trans
-  &kp NUMBER_1  &kp A   &kp S   &kp D      &trans    &trans  &trans  &trans  &trans  &trans
-  &kp NUMBER_2  &trans  &trans  &trans     &trans    &trans  &trans  &trans  &trans  &trans
-  &trans        &trans  &trans  &kp SPACE  &trans    &trans  &trans  &to 0   &trans  &trans
+  &kp Q         &kp W         &kp E           &kp R      &kp T        &trans  &trans  &trans  &trans  &trans
+  &kp A         &kp S         &kp D           &kp F      &kp G        &trans  &trans  &trans  &trans  &trans
+  &kp Z         &kp X         &kp C           &kp V      &kp B        &trans  &trans  &trans  &trans  &trans
+  &kp NUMBER_1  &kp NUMBER_2  &kp LEFT_SHIFT  &kp SPACE  &kp LCTRL    &trans  &trans  &to 0   &trans  &trans
             >;
         };
     };
